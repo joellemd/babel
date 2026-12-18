@@ -1,5 +1,4 @@
+var _x;
 class A {
-  static {
-    babelHelpers.defineProperty(this, x, y);
-  }
+  static [_x = babelHelpers.toPropertyKey(x)] = babelHelpers.defineProperty(this, _x, y)[_x];
 }
